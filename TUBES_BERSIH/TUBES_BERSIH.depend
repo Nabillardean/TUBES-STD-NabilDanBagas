@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1798698466 source:c:\users\nabil ardean akbar\onedrive\desktop\dokumen penting\tpstd\tpsll\tubes_bersih\main.cpp
+	"MLL.h"
+
+1798703220 c:\users\nabil ardean akbar\onedrive\desktop\dokumen penting\tpstd\tpsll\tubes_bersih\mll.h
+	<iostream>
+	<string>
+
+1798698453 source:c:\users\nabil ardean akbar\onedrive\desktop\dokumen penting\tpstd\tpsll\tubes_bersih\mll.cpp
+	"MLL.h"
+
